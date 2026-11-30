@@ -1,0 +1,24 @@
+spring:
+    application:
+        name: product-service
+    datasource:
+        driver-class-name: org.postgresql.Driver
+        password: 1234$
+        url: jdbc:postgresql://product-db:5432/product_db
+        username: postgres
+    jpa:
+        hibernate:
+            ddl-auto: update
+        properties:
+            hibernate:
+                dialect: org.hibernate.dialect.PostgreSQLDialect
+                format_sql: true
+        show-sql: true
+management:
+    endpoints:
+        web:
+            exposure:
+                include: health, info, prometheus
+        metrics:
+            tags:
+                application: ${spring.application.name}
