@@ -82,7 +82,7 @@
             context: .
             push: ${{ github.event_name != 'pull_request' }}
             tags: |
-              haibtrikkei/product-backend-ss13-260316:latest
-              haibtrikkei/product-backend-ss13-260316:${{ github.sha }}
+              haibtrikkei/product-backend-ss13-2603161:latest
+              haibtrikkei/product-backend-ss13-2603161:${{ github.sha }}
             cache-from: type=gha
             cache-to: type=gha,mode=max

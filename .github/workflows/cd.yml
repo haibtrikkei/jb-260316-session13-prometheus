@@ -43,7 +43,7 @@ jobs:
             echo "=========================================================="
 
             DEPLOY_PATH="jb-260316-session13-prometheus"  
-            IMAGE_NAME="haibtrikkei/product-backend-ss13-260316"
+            IMAGE_NAME="haibtrikkei/product-backend-ss13-2603161"
 
             # 1. Clone repository neu chua ton tai
             if [ ! -d "$DEPLOY_PATH" ]; then
